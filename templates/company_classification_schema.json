@@ -1,0 +1,34 @@
+{
+  "company_name": "",
+  "website": null,
+  "is_b2b": null,
+  "is_saas": null,
+  "recurring_revenue_signal": null,
+  "stage_assessment": {
+    "estimated_stage": "Series A | Series B | Series C | Unknown",
+    "signals_met": 0,
+    "evidence": []
+  },
+  "metrics": {
+    "arr_estimate": null,
+    "employee_count": null,
+    "funding_total": null,
+    "latest_round": null,
+    "growth_signal": null,
+    "nrr_signal": null
+  },
+  "quality_signals": {
+    "has_pricing_tiers": null,
+    "has_integrations": null,
+    "has_api_or_docs": null,
+    "has_customer_case_studies": null,
+    "has_sales_team_signal": null,
+    "has_security_or_compliance_signal": null
+  },
+  "exclusion_flags": [],
+  "target_fit_score": 0,
+  "confidence_score": 0.0,
+  "final_classification": "Ideal | Good | Edge Case | Not Target",
+  "reasoning": [],
+  "evidence_sources": []
+}

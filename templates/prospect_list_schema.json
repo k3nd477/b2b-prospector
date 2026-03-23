@@ -1,0 +1,60 @@
+[
+  {
+    "company_name": "",
+    "website": null,
+    "location": {
+      "city": null,
+      "state": null,
+      "country": null,
+      "remote_first": null
+    },
+    "is_b2b": null,
+    "is_saas": null,
+    "recurring_revenue_signal": null,
+    "stage_assessment": {
+      "estimated_stage": "Series A | Series B | Series C | Unknown",
+      "signals_met": 0,
+      "evidence": []
+    },
+    "metrics": {
+      "arr_estimate": null,
+      "employee_count": null,
+      "funding_total": null,
+      "latest_round": null,
+      "growth_signal": null
+    },
+    "marketing_signals": {
+      "has_dedicated_marketing_team": null,
+      "has_demand_gen_or_growth_hire": null,
+      "has_marketing_ops_or_revops": null,
+      "has_paid_acquisition_motion": null,
+      "has_content_or_seo_presence": null,
+      "has_case_studies_or_logos": null
+    },
+    "quality_signals": {
+      "has_pricing_tiers": null,
+      "has_integrations": null,
+      "has_api_or_docs": null,
+      "has_sales_team_signal": null,
+      "has_security_or_compliance_signal": null
+    },
+    "exclusion_flags": [],
+    "target_fit_score": 0,
+    "confidence_score": 0.0,
+    "final_classification": "Ideal | Good | Edge Case | Not Target",
+    "reasoning": [],
+    "evidence_sources": [],
+    "contacts": [
+      {
+        "name": null,
+        "title": null,
+        "seniority": "primary | secondary",
+        "email": null,
+        "phone": null,
+        "linkedin_url": null,
+        "contact_source": null,
+        "enrichment_needed": false
+      }
+    ]
+  }
+]
